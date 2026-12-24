@@ -1,7 +1,7 @@
 {
-    "version":  "1.9.7",
-    "windows_url":  "https://github.com/j29980424/billiards3d-releases/releases/download/v1.9.7/Billiards3D_v1.9.7_win64.zip",
-    "size":  48315878,
-    "sha256":  "dc804d81e90366b309209c77151f0152aca027eb16f55b6f01ccc6f7b91ec757",
-    "notes":  "Billiards3D v1.9.7\n\n・球桿比例修正：半徑改由 CueGeometry.radius_at() × 0.80 推導（皮頭約 9.6 mm、尾端約 22.9 mm），由皮頭到尾塞單調漸粗，飾環只略微突出；物理手感不變。\n・HUD 白話化：低點高抬桿顯示「低桿旋球（不跳球）」，真正跳球才顯示「跳球」；操作說明補上「仰角 ≥12° 且擊球點在中心／高點」。\n・新增「檢查更新」：顯示更新說明與下載進度、驗證大小與 SHA256 後解壓；按「立即更新並重開」自動備份舊 exe、覆蓋新版 exe 與連機說明.txt 並重開；無寫入權限時提供手動更新位置。\n"
+    "version":  "1.9.8",
+    "windows_url":  "https://github.com/j29980424/billiards3d-releases/releases/download/v1.9.8/Billiards3D_v1.9.8_win64.zip",
+    "size":  48319188,
+    "sha256":  "94637b55b456fedd5dcb70a64e00f534aa0ec508d8aa34b2aaf626214184e7d5",
+    "notes":  "Billiards3D v1.9.8\n\n・電腦強度改為五級：新手／簡單／普通（預設）／困難／大師；單機設定頁「電腦強度」顯示目前第幾級（例：普通（3/5）），切換立即記住，下次開遊戲沿用。沒有新增按鍵，設定版本維持 7、連機協議維持 3。\n・五級以完整 AI 對 AI 自戰校準：所有等級共用同一套物理、規則、球桿淨空與 Push Out 判斷，只調整瞄準誤差、力量誤差、進球速度餘裕、候選球選擇、開球穩定度與司諾克彩球價值；大師幾乎不失誤，新手較常失誤但仍合法出桿。\n・自戰結果：9 號球 Race to 3（每組 16 場）相鄰等級高階勝率 68.8%／75.0%／81.3%／62.5%，大師對新手 16:0；司諾克單局（每組 8 局）相鄰高階勝率 87.5%／75.0%／87.5%／62.5%，所有對戰 0 場逾時。\n・新增 headless AI 自戰工具（tests/ai_selfplay_bench.gd）與多程序平行啟動器（tools/run_ai_selfplay.ps1），以及 v1.9.8 回歸測試；同步改善司諾克低階 AI 過長的單局節奏。\n"
 }
