@@ -1,7 +1,7 @@
 {
     "version":  "1.9.7",
     "windows_url":  "https://github.com/j29980424/billiards3d-releases/releases/download/v1.9.7/Billiards3D_v1.9.7_win64.zip",
-    "size":  48315288,
-    "sha256":  "70a00ba5305ab47c3bd790ea247c0a7b6637c0fa6068da81919bf1587373cc98",
-    "notes":  "# Billiards3D v1.9.7\n\n## 球桿外觀與第一人稱視覺瘦身\n- 修正球桿錐度方向顛倒：半徑改由 `CueGeometry.radius_at()` 推導並乘上視覺係數 0.80（皮頭約 9.6 mm、接牙約 16.7 mm、尾端約 22.9 mm），由皮頭到尾塞單調漸粗。\n- 金屬飾環、接牙、握把與尾塞只略微突出，不再有粗細反轉或誇張台階；物理碰撞與擊球手感不變。\n- 司諾克球桿姿態改用實際球半徑（52.5 mm）與該模式的擊球點上限。\n\n## HUD 文字白話化\n- 低擊球點＋高抬桿改顯示藍色「X° 低桿旋球」與副標「低桿旋球（不跳球）」；左下擊球點面板註明「低擊點旋球（不跳球）」；只有真正跳球才顯示「X° 跳球」。\n- 操作說明補上跳球條件：仰角 ≥12° 且擊球點在中心／高點（高於約 -0.18R）。\n\n## 遊戲內檢查更新（GitHub Releases）\n- 主選單新增「檢查更新」按鈕；啟動時背景檢查最新版本，有新版本時按鈕顯示「有新版本 vX.Y.Z」。\n- 顯示更新說明與檔案大小，下載時顯示進度；下載完成驗證檔案大小與 SHA256 後解壓縮。\n- 按「立即更新並重開」會關閉遊戲，由 PowerShell 更新腳本備份舊 `Billiards3D.exe` 為 `.old`、覆蓋新版 exe 與 `連機說明.txt`，再自動重開。\n- 若遊戲資料夾沒有寫入權限，會顯示更新檔位置與「開啟下載資料夾」按鈕供手動覆蓋。\n- 更新資訊只讀公開的 `j29980424/billiards3d-releases` 的 `version.json` 與 Release zip，不含原始碼、不使用 GitHub API 查版本。\n\n## 測試與檔案\n- 新增 `tests/test_v197_features.gd`（95 項）與 `tests/capture_v197.gd`；更新 `test_v196_features.gd`（69 項）、`test_window_modes.gd`（217 項）等測試。\n- Windows x64 下載檔：`Billiards3D_v1.9.7_win64.zip`（含 `Billiards3D.exe` 與 `連機說明.txt`）。\n"
+    "size":  48315878,
+    "sha256":  "dc804d81e90366b309209c77151f0152aca027eb16f55b6f01ccc6f7b91ec757",
+    "notes":  "Billiards3D v1.9.7\n\n・球桿比例修正：半徑改由 CueGeometry.radius_at() × 0.80 推導（皮頭約 9.6 mm、尾端約 22.9 mm），由皮頭到尾塞單調漸粗，飾環只略微突出；物理手感不變。\n・HUD 白話化：低點高抬桿顯示「低桿旋球（不跳球）」，真正跳球才顯示「跳球」；操作說明補上「仰角 ≥12° 且擊球點在中心／高點」。\n・新增「檢查更新」：顯示更新說明與下載進度、驗證大小與 SHA256 後解壓；按「立即更新並重開」自動備份舊 exe、覆蓋新版 exe 與連機說明.txt 並重開；無寫入權限時提供手動更新位置。\n"
 }
